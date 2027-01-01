@@ -59,7 +59,8 @@ export function EstimateApp() {
   }, [state.lines]);
 
   function remember(next: VState) {
-    setPast((p) => [...p, clone(stateRef.current)]);
+    const before = clone(stateRef.current);
+    setPast((p) => [...p, before]);
     warnShowerTile(next);
     stateRef.current = next; // the next sentence can land before the screen redraws
     setState(next);
@@ -181,7 +182,8 @@ export function EstimateApp() {
   }
 
   function startOver() {
-    setPast((p) => [...p, clone(stateRef.current)]);
+    const before = clone(stateRef.current);
+    setPast((p) => [...p, before]);
     stateRef.current = EMPTY;
     setState(EMPTY);
     setHeard("");
