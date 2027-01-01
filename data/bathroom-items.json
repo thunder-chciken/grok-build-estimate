@@ -1,0 +1,373 @@
+{
+  "note": "Real item names. ALL PRICES ARE MADE UP for testing. 0 means no price on file, so the app must ask.",
+  "groups": [
+    {
+      "name": "Shower & Tub Options",
+      "items": [
+        {
+          "id": "tile-tub-surround",
+          "trade": "Tile",
+          "name": "Tub surround",
+          "unit": "job",
+          "unitPrice": 1000,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "tile-shower-traditional",
+          "trade": "Tile",
+          "name": "Traditional shower",
+          "unit": "job",
+          "unitPrice": 1500,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "tile-shower-zero-entry",
+          "trade": "Tile",
+          "name": "Zero-entry (curbless) shower",
+          "unit": "job",
+          "unitPrice": 2000,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "bath-freestanding-swap",
+          "trade": "Fixtures & Hardware",
+          "name": "Remove bathtub & install freestanding tub",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        }
+      ]
+    },
+    {
+      "name": "Tile by the Sq Ft",
+      "items": [
+        {
+          "id": "tile-install-std",
+          "trade": "Tile",
+          "name": "Tile install, 12x24 or smaller",
+          "unit": "sq ft",
+          "unitPrice": 13,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "tile-install-large",
+          "trade": "Tile",
+          "name": "Tile install, larger than 12x24",
+          "unit": "sq ft",
+          "unitPrice": 7,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "tile-stone",
+          "trade": "Tile",
+          "name": "Natural stone / marble install",
+          "unit": "sq ft",
+          "unitPrice": 9,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "tile-accent-wall",
+          "trade": "Tile",
+          "name": "Accent wall",
+          "unit": "sq ft",
+          "unitPrice": 11,
+          "taxable": false,
+          "active": true
+        }
+      ]
+    },
+    {
+      "name": "Vanity & Top",
+      "items": [
+        {
+          "id": "cab-vanity-lf",
+          "trade": "Cabinets & Countertops",
+          "name": "Vanity cabinet",
+          "unit": "lin ft",
+          "unitPrice": 400,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "ctop-vanity",
+          "trade": "Cabinets & Countertops",
+          "name": "Vanity top",
+          "unit": "sq ft",
+          "unitPrice": 7,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "cab-vanity-sink",
+          "trade": "Cabinets & Countertops",
+          "name": "Vanity sink",
+          "unit": "each",
+          "unitPrice": 400,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "plumb-second-sink",
+          "trade": "Plumbing",
+          "name": "Add a second sink to a single-sink layout",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "plumb-vanity-faucet",
+          "trade": "Plumbing",
+          "name": "Vanity faucet",
+          "unit": "each",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        }
+      ]
+    },
+    {
+      "name": "Plumbing",
+      "items": [
+        {
+          "id": "plumb-toilet-reset",
+          "trade": "Plumbing",
+          "name": "Remove & reset toilet",
+          "unit": "each",
+          "unitPrice": 200,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "plumb-tub-freestanding",
+          "trade": "Plumbing",
+          "name": "Freestanding tub drain & valve",
+          "unit": "each",
+          "unitPrice": 250,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "plumb-tub-freestanding-deck",
+          "trade": "Plumbing",
+          "name": "Freestanding tub with deck-mount faucet",
+          "unit": "each",
+          "unitPrice": 300,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "plumb-valve",
+          "trade": "Plumbing",
+          "name": "Install shower or tub valve",
+          "unit": "each",
+          "unitPrice": 351,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "plumb-diverter",
+          "trade": "Plumbing",
+          "name": "Install three-way shower diverter valve",
+          "unit": "each",
+          "unitPrice": 400,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "plumb-tub-wall",
+          "trade": "Plumbing",
+          "name": "Tub install, wall mount",
+          "unit": "each",
+          "unitPrice": 200,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "plumb-angle-stop-each",
+          "trade": "Plumbing",
+          "name": "Replace angle stops",
+          "unit": "each",
+          "unitPrice": 250,
+          "taxable": false,
+          "active": true
+        }
+      ]
+    },
+    {
+      "name": "Electrical",
+      "items": [
+        {
+          "id": "elec-can",
+          "trade": "Electrical",
+          "name": "Add recessed can light",
+          "unit": "each",
+          "unitPrice": 300,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "elec-fan",
+          "trade": "Electrical",
+          "name": "Install new exhaust vent",
+          "unit": "each",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "elec-lighted-mirror",
+          "trade": "Electrical",
+          "name": "Lighted mirror",
+          "unit": "each",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "elec-lighted-niche",
+          "trade": "Electrical",
+          "name": "Lighted niche",
+          "unit": "each",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "elec-heat",
+          "trade": "Electrical",
+          "name": "Heated floors",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "elec-lighted-vanity",
+          "trade": "Electrical",
+          "name": "Lighted vanity",
+          "unit": "each",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "elec-misc",
+          "trade": "Electrical",
+          "name": "Miscellaneous electrical",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        }
+      ]
+    },
+    {
+      "name": "Drywall & Painting",
+      "items": [
+        {
+          "id": "dw-bath",
+          "trade": "Insulation & Drywall",
+          "name": "Drywall",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "paint-walls-job",
+          "trade": "Painting",
+          "name": "Paint walls",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "paint-ceiling-job",
+          "trade": "Painting",
+          "name": "Paint ceiling",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "paint-trim-job",
+          "trade": "Painting",
+          "name": "Paint trim",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "paint-doors-job",
+          "trade": "Painting",
+          "name": "Paint doors",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "paint-vanity-job",
+          "trade": "Painting",
+          "name": "Paint or stain vanity",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "paint-closet-job",
+          "trade": "Painting",
+          "name": "Paint closet",
+          "unit": "job",
+          "unitPrice": 0,
+          "taxable": false,
+          "active": true
+        }
+      ]
+    },
+    {
+      "name": "Dumpster Rental",
+      "items": [
+        {
+          "id": "clean-dumpster-sm",
+          "trade": "Cleanup & Disposal",
+          "name": "Small dumpster",
+          "unit": "each",
+          "unitPrice": 350,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "clean-dumpster-md",
+          "trade": "Cleanup & Disposal",
+          "name": "Medium dumpster",
+          "unit": "each",
+          "unitPrice": 400,
+          "taxable": false,
+          "active": true
+        },
+        {
+          "id": "clean-dumpster-lg",
+          "trade": "Cleanup & Disposal",
+          "name": "Large dumpster",
+          "unit": "each",
+          "unitPrice": 200,
+          "taxable": false,
+          "active": true
+        }
+      ]
+    }
+  ]
+}
